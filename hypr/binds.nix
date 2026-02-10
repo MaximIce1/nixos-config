@@ -7,5 +7,7 @@
       "$mod, mouse_down, workspace, e-1"
       "$mod, mouse_up, workspace, e+1"
       
+      "$mod, mouse:272, movewindow"
+      "$mod, mouse:273, resizewindow"
     ];
 }
