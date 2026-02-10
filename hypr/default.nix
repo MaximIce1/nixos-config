@@ -1,4 +1,4 @@
 {
   wayland.windowManager.hyprland.enable = true;
-  imports = [ ./config.nix ];
+  imports = [ ./hyprland.nix ];
 }
