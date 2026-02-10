@@ -55,6 +55,10 @@
        lm_sensors
        pciutils
        usbutils
+
+       vscodium
+       v2rayn
+       sing-box
   ];
 
   programs = {
