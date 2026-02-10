@@ -4,6 +4,7 @@
   imports = [
     ./hypr
     ./programs
+    ./environment.nix
   ];
 
   home = {

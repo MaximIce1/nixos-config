@@ -40,6 +40,10 @@
     # Launcher
 
     "$mod, SUPER_L, exec, walker"
+
+    # Logout
+    
+    "$mod SHIFT, H, exit"
   ];
   wayland.windowManager.hyprland.settings.bindm = [
     "$mod, mouse:272, movewindow"

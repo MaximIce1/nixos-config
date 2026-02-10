@@ -8,14 +8,14 @@
   };
 
   wayland.windowManager.hyprland.settings.input = {
-    kb_layout = "us, ru";
-    kb_options = "grp:ctrl_space_toggle";
+    kb_layout = "us";
     force_no_accel = true;
-
   };
 
   imports = [ 
     ./binds.nix
+    ./execs.nix
+    ./env.nix
     ./workspaces
   ]; 
 }

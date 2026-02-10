@@ -68,6 +68,14 @@
 
     (discord.override {
       withVencord = true;
+      commandLineArgs = [
+        "--enable-features=UseOzonePlatform"
+        "--ozone-platform=wayland"
+        "--disable-gpu-sandbox"
+        "--enable-wayland-ime"
+        "--wayland-text-input-version=1"
+    ];
+
     })
 
     grimblast
