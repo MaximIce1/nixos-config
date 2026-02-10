@@ -31,6 +31,16 @@
       options = [ "fmask=0077" "dmask=0077" ];
     };
 
+  fileSystems."/mnt/Games" =
+    { device = "/dev/disk/by-uuid/bbd778b8-7ee6-4c77-a1fa-7a703851647e";
+      fsType = "btrfs";
+    };
+
+  fileSystems."/mnt/Stuff" =
+    { device = "/dev/disk/by-uuid/B0029AC0029A8B4C";
+      fsType = "ntfs3";
+    };
+
   swapDevices =
     [ { device = "/dev/disk/by-uuid/3426eba9-fc7f-4d04-adb4-24385a541725"; }
     ];

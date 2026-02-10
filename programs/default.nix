@@ -3,74 +3,81 @@
 {
   imports = [
     inputs.zen-browser.homeModules.twilight
+    inputs.walker.homeManagerModules.default
   ];
 
   home.packages = with pkgs; [
-       fastfetch
-       nnn
+    fastfetch
+    nnn
 
-       p7zip
-       gnutar
-       zip
-       unzip
-       xz
+    p7zip
+    gnutar
+    zip
+    unzip
+    xz
 
-       ripgrep
-       jq
-       yq-go
-       eza
-       zoxide
-       fzf
+    ripgrep
+    jq
+    yq-go
+    eza
+    zoxide
+    fzf
 
-       mtr
-       nmap
-       socat
-       dnsutils
-       ldns
+    mtr
+    nmap
+    socat
+    dnsutils
+    ldns
 
-       cowsay
-       sl
-       file
-       which
-       gnused
-       gawk
-       zstd
-       gnupg
-       tree
+    cowsay
+    sl
+    file
+    which
+    gnused
+    gawk
+    zstd
+    gnupg
+    tree
+    
 
-       nix-output-monitor
+    nix-output-monitor
 
-       hugo
-       glow
+    hugo
+    glow
 
-       btop
-       iotop
-       iftop
+    btop
+    iotop
+    iftop
 
-       strace
-       ltrace
-       lsof
+    strace
+    ltrace
+    lsof
 
-       sysstat
-       lm_sensors
-       pciutils
-       usbutils
+    sysstat
+    lm_sensors
+    pciutils
+    usbutils
 
-       vscodium
-       v2rayn
-       sing-box
+    vscodium
+    v2rayn
+    sing-box
 
-       (discord.override {
-        withVencord = true;
-       })
+    osu-lazer-bin
+
+    
+
+    (discord.override {
+      withVencord = true;
+    })
+
+    grimblast
+    satty
+
+    wl-clipboard
   ];
 
   programs = {
     git = {
-      enable = true;
-    };
-    
-    kitty = {
       enable = true;
     };
 
@@ -90,6 +97,9 @@
       enable = true;
     };
 
-    
+    walker = {
+      enable = true;
+      runAsService = true;
+    };
   };
 }

@@ -19,7 +19,6 @@
     "$mod, 8, workspace, 8"
     "$mod, 9, workspace, 9"
     "$mod, 0, workspace, 10"
-    # "$mod ALT, S"
 
     # MoveToWorkspace
 
@@ -34,6 +33,13 @@
     "$mod ALT, 9, movetoworkspace, 9"
     "$mod ALT, 0, movetoworkspace, 10"
 
+    # Screenshots
+
+    "$mod CTRL, S, exec, grimblast -f copy area"
+
+    # Launcher
+
+    "$mod, SUPER_L, exec, walker"
   ];
   wayland.windowManager.hyprland.settings.bindm = [
     "$mod, mouse:272, movewindow"
