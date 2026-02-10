@@ -59,6 +59,10 @@
        vscodium
        v2rayn
        sing-box
+
+       (discord.override {
+        withVencord = true;
+       })
   ];
 
   programs = {
@@ -67,6 +71,10 @@
     };
     
     kitty = {
+      enable = true;
+    };
+
+    alacritty = {
       enable = true;
     };
     
